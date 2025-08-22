@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitBoom - De Tudo pra Academia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="FitBoom Logo" class="logo">
+    <h1>FitBoom</h1>
+    <nav>
+      <a href="#categorias">Categorias</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#blog">Blog</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>De Tudo pra Academia</h2>
+    <button>Conheça todos os produtos</button>
+  </section>
+
+  <section id="categorias" class="categorias">
+    <h2>Categorias</h2>
+    <div class="produtos">
+      <div class="produto">
+        <img src="imagens/halteres.jpg" alt="Halteres">
+        <p>Halteres - R$ 199,99</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto">
+        <img src="imagens/maquina.jpg" alt="Máquina de Academia">
+        <p>Máquinas - R$ 1.299,99</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto">
+        <img src="imagens/roupas.jpg" alt="Roupas Fitness">
+        <p>Roupas Fitness - R$ 99,99</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto">
+        <img src="imagens/suplementos.jpg" alt="Suplementos">
+        <p>Suplementos - R$ 79,99</p>
+        <button>Comprar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes" class="avaliacoes">
+    <h2>Avaliações</h2>
+    <p>⭐⭐⭐⭐⭐ Paulo: Ótimo produto e entrega rápida!</p>
+    <p>⭐⭐⭐⭐ Maria: Bom custo-benefício.</p>
+  </section>
+
+  <section id="blog" class="blog">
+    <h2>Blog</h2>
+    <article>10 Dicas para hipertrofia muscular</article>
+    <article>Alimentação para performance</article>
+    <article>Treino para ganho de massa</article>
+  </section>
+
+  <section id="promocoes" class="promocoes">
+    <h2>Ofertas Relâmpago</h2>
+    <p>Black Friday FitBoom - até 50% OFF</p>
+    <button>Comprar Agora</button>
+  </section>
+
+  <!-- Modal de Checkout -->
+  <section id="checkout" class="checkout">
+    <h2>Checkout</h2>
+    <form>
+      <label>Nome: <input type="text" required></label>
+      <label>Email: <input type="email" required></label>
+      <label>Endereço de Entrega: <input type="text" required></label>
+      <h3>Forma de Pagamento</h3>
+      <select required>
+        <option value="">Selecione</option>
+        <option>Cartão de Crédito</option>
+        <option>Pix</option>
+        <option>Boleto</option>
+        <option>Mercado Pago</option>
+      </select>
+      <h3>Cupom de Desconto</h3>
+      <input type="text" placeholder="Digite seu cupom">
+      <button type="submit">Finalizar Compra</button>
+    </form>
+    <button id="fecharCheckout">Fechar</button>
+  </section>
+
+  <footer id="contato">
+    <p>FitBoom © 2025 - Todos os direitos reservados.</p>
+    <p>Email: contato@fitboom.com.br</p>
+    <p>Instagram: @fitbooom | Facebook: FitBoom</p>
+    <p>Telefone: (19) 99737-0409</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
